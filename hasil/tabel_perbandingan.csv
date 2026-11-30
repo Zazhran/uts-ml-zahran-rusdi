@@ -1,0 +1,5 @@
+Model,F1 CV (rata ± sb),F1 Uji,CI 95% Uji,Accuracy Uji,Training Time (s),Inferensi / 1000 baris (s)
+Dummy (Most Frequent),0.000 ± 0.000,0.0,"[0.000, 0.000]",0.759,5.591,0.0079
+"Decision Tree (max_depth=10, min_samples_leaf=15)",0.656 ± 0.008,0.688,"[0.667, 0.709]",0.868,14.197,0.0059
+Gaussian Naive Bayes (var_smoothing=1e-05),0.538 ± 0.003,0.55,"[0.534, 0.567]",0.633,3.278,0.0112
+"KNN (n_neighbors=15, weights=uniform)",0.648 ± 0.008,0.666,"[0.646, 0.686]",0.847,29.936,0.2965
