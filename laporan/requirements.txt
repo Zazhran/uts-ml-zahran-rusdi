@@ -1,0 +1,12 @@
+# Daftar dependensi untuk menjalankan notebooks/01_eda.ipynb, 02_model.ipynb, dan 03_analisis.ipynb
+# Lingkungan eksekusi tercatat: Python 3.13.18 (Google Colab / Jupyter)
+# Catatan: versi scikit-learn==1.6.1 terverifikasi langsung dari hasil/best_model.joblib
+
+numpy==2.0.2
+pandas==2.2.2
+scikit-learn==1.6.1
+scipy==1.14.1
+matplotlib==3.10.0
+seaborn==0.13.2
+joblib==1.4.2
+psutil==5.9.5
